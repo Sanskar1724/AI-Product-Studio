@@ -4,8 +4,8 @@ const REPOS_API = "https://api.github.com/users/Sanskar1724/repos?per_page=100";
 const CACHE_KEY = "forge:github";
 const CACHE_MS = 30 * 60 * 1000;
 
-const SNAPSHOT = { repos: 31, stars: 103 };
-const SNAPSHOT_LABEL = "GitHub snapshot, Oct 2026";
+const SNAPSHOT = { repos: 44, stars: 116 };
+const SNAPSHOT_LABEL = "GitHub snapshot, Nov 2026";
 
 interface Live {
   repos: number;

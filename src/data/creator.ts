@@ -88,8 +88,8 @@ export const STACK_GROUPS: StackGroup[] = [
 ];
 
 export const SIGNALS: { value: number; suffix: string; label: string; live?: "repos" | "stars" }[] = [
-  { value: 31, suffix: "", label: "PUBLIC REPOSITORIES", live: "repos" },
-  { value: 103, suffix: "", label: "GITHUB STARS", live: "stars" },
+  { value: 44, suffix: "", label: "PUBLIC REPOSITORIES", live: "repos" },
+  { value: 116, suffix: "", label: "GITHUB STARS", live: "stars" },
   { value: 10, suffix: "+", label: "AI / SOFTWARE BUILDS" },
   { value: 300, suffix: "+", label: "DSA PROBLEMS" },
   { value: 10, suffix: "+", label: "CERTIFICATIONS" },
@@ -151,7 +151,7 @@ export const EDUCATION_JOURNEY = [
   {
     period: "Present",
     title: "B.Tech Computer Engineering",
-    place: "Second Year — Programming, Data Structures, Web Technologies, AI Tools",
+    place: "Third Year — Programming, Data Structures, Web Technologies, AI Tools",
   },
   { period: "2024", title: "12th Grade — 83.83%", place: "Jawahar Nehru Vidyalaya Barbada" },
   { period: "2022", title: "10th Grade — 88.4%", place: "Swami Vivekanand Public School" },
