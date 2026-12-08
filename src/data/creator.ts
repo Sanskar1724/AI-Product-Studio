@@ -49,8 +49,8 @@ export const CREATOR_BUILDS: CreatorBuild[] = [
     no: "02",
     name: "PAYTRUST AI",
     tagline: "Evidence-Driven Payment Safety",
-    tech: ["Python", "FastAPI", "Streamlit", "ML", "LLMs"],
-    desc: "A deterministic payment authorization layer for AI agents combining risk analysis, authorization decisions, audit trails and fraud-model evaluation.",
+    tech: ["Python", "FastAPI", "React", "PostgreSQL", "Redis", "MCP"],
+    desc: "A deterministic payment authorization layer for AI agents: before an agent pays, PayTrust answers ALLOW, ASK_USER or DENY with the evidence, through an API, a Python SDK and an MCP server.",
     repo: "https://github.com/Sanskar1724/PayTrust_AI",
   },
   {
@@ -88,8 +88,8 @@ export const STACK_GROUPS: StackGroup[] = [
 ];
 
 export const SIGNALS: { value: number; suffix: string; label: string; live?: "repos" | "stars" }[] = [
-  { value: 44, suffix: "", label: "PUBLIC REPOSITORIES", live: "repos" },
-  { value: 116, suffix: "", label: "GITHUB STARS", live: "stars" },
+  { value: 45, suffix: "", label: "PUBLIC REPOSITORIES", live: "repos" },
+  { value: 118, suffix: "", label: "GITHUB STARS", live: "stars" },
   { value: 10, suffix: "+", label: "AI / SOFTWARE BUILDS" },
   { value: 300, suffix: "+", label: "DSA PROBLEMS" },
   { value: 10, suffix: "+", label: "CERTIFICATIONS" },

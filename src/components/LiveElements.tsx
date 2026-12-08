@@ -10,7 +10,7 @@ const NODES = [
   { x: 0.3, y: 0.65, label: "RAG", detail: "Retrieval over your docs — grounded answers, no freelancing." },
   { x: 0.5, y: 0.25, label: "Fine-tuning", detail: "QLoRA on Qwen 2.5, CPT → SFT → DPO pipelines." },
   { x: 0.68, y: 0.6, label: "Transformers", detail: "Decoder-only builds from scratch — RoPE, GQA, SwiGLU." },
-  { x: 0.86, y: 0.32, label: "Applied ML", detail: "Risk scoring with bounded responses — PayTrust_AI." },
+  { x: 0.86, y: 0.32, label: "Applied ML", detail: "Deterministic payment decisions with evidence — PayTrust_AI." },
 ];
 
 export function NeuralField() {
